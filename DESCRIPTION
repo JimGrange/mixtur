@@ -39,7 +39,7 @@ Imports:
   ggplot2, 
   rlang,
   tidyr
-Suggests: knitr, rmarkdown
+Suggests: knitr, rmarkdown, testthat
 License: GPL-3
 LazyData: true
 URL: https://github.com/JimGrange/mixtur
