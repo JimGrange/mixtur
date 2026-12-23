@@ -2914,7 +2914,7 @@ plot_model_parameters <- function(model_fit,
         plot_data$Parameter <- factor(plot_data$Parameter,
                                       levels = c("kappa", "p_t", "p_u"))
         plot <- ggplot(plot_data, aes(x = .data$set_size,
-                                      y = .data$mean_value)) ++
+                                      y = .data$mean_value)) +
           geom_errorbar(aes(ymax = .data$mean_value + .data$se_value,
                             ymin = .data$mean_value - .data$se_value),
                         width = 0.00) +
